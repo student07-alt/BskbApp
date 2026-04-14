@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="f3443e0c21cb4173bfea45112693a252" Name="Diagram1" ZoomLevel="94">
+        <EntityTypeShape EntityType="НехтехимавтоматикаModel.departments" Width="1.5" PointX="0.75" PointY="1.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="НехтехимавтоматикаModel.employees" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="НехтехимавтоматикаModel.equipment" Width="1.5" PointX="3" PointY="6.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="НехтехимавтоматикаModel.project_assignments" Width="1.5" PointX="5.25" PointY="1.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="НехтехимавтоматикаModel.projects" Width="1.5" PointX="8.875" PointY="3" IsExpanded="true" />
+        <EntityTypeShape EntityType="НехтехимавтоматикаModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="5.75" IsExpanded="true" />
+        <AssociationConnector Association="НехтехимавтоматикаModel.FK__employees__depar__3A81B327" ManuallyRouted="false" />
+        <AssociationConnector Association="НехтехимавтоматикаModel.FK__project_a__emplo__46E78A0C" ManuallyRouted="false" />
+        <AssociationConnector Association="НехтехимавтоматикаModel.FK__project_a__equip__47DBAE45" ManuallyRouted="false" />
+        <AssociationConnector Association="НехтехимавтоматикаModel.FK__project_a__proje__45F365D3" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
